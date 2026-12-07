@@ -1,0 +1,117 @@
+.selector {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem 1rem 1.5rem;
+}
+
+.title {
+  margin: 0;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.count {
+  margin: 0.25rem 0 1rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.globalButtons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.globalButtons > button {
+  min-width: min(100%, 16rem);
+  min-height: 2.1rem;
+  padding-block: 0.3rem;
+}
+
+.group + .group {
+  margin-top: 1rem;
+}
+
+.groupHeader {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.groupHeader h3 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.columns {
+  /* Todas las filas en una línea; las columnas se encogen en pantallas estrechas. */
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(1.65rem, 2.5rem);
+  justify-content: start;
+  overflow-x: auto;
+}
+
+.columns.wide {
+  grid-auto-columns: minmax(2.3rem, 2.9rem);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0 0.55rem;
+  border: 1px solid #b9c3bf;
+  border-left-width: 0; /* bordes compartidos como una tabla */
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s;
+}
+
+.column:first-child {
+  border-left-width: 1px;
+}
+
+.column:hover {
+  background: #f5f8f7;
+}
+
+.column.checked {
+  background: var(--accent-soft);
+}
+
+.column input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--tab);
+  cursor: pointer;
+}
+
+.chars {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.columns.wide .chars {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 400px) {
+  .selector {
+    padding-inline: 0.6rem;
+  }
+}

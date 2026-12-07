@@ -1,0 +1,320 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Zona superior con degradado (como la referencia) ── */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1rem 0.75rem 1.5rem;
+  background: linear-gradient(180deg, var(--hero-from), var(--hero-to));
+}
+
+.hero > * {
+  width: 100%;
+  max-width: 30rem;
+  margin-inline: auto;
+}
+
+.options {
+  padding: 0.6rem 1rem;
+}
+
+.noVoice {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.more {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.more summary {
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.15rem 0;
+}
+
+.more[open] summary {
+  margin-bottom: 0.25rem;
+}
+
+/* ── Tarjeta del kana ── */
+.kanaCard {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem 1rem 0.4rem;
+}
+
+.kana {
+  font-size: clamp(4.5rem, 22vw, 6.5rem);
+  line-height: 1.15;
+}
+
+.emptyMsg {
+  margin: 2.2rem 1rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.speak {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #8a9590;
+}
+
+.speak:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.speak:disabled {
+  opacity: 0.35;
+}
+
+.feedback {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-height: 1.9rem;
+  font-size: 1.15rem;
+}
+
+.given {
+  color: var(--danger);
+  text-decoration: line-through;
+}
+
+.arrow {
+  color: var(--muted);
+}
+
+.expected {
+  font-size: 1.35rem;
+  color: var(--accent-strong);
+}
+
+.flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--accent);
+  animation: flash 0.45s ease-out forwards;
+}
+
+@keyframes flash {
+  from {
+    opacity: 0.28;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* ── Respuesta ── */
+.answer {
+  display: block;
+  width: 100%;
+  height: 3.2rem;
+  padding: 0 1rem;
+  border: 3px solid var(--accent);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 1.4rem;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.answer:focus {
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.55);
+}
+
+.answer::placeholder {
+  color: #b4beba;
+  font-size: 1rem;
+}
+
+.answerWrong,
+.answerWrong:focus {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.answer:disabled {
+  background: #f1f4f3;
+  border-color: #cfd8d4;
+}
+
+/* ── Sesión ── */
+.sessionCard {
+  text-align: center;
+}
+
+.sessionSetup h2,
+.summary h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.minutesRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.minutes {
+  width: 8rem;
+  height: 4.2rem;
+  border: 3px solid #a9dcc3;
+  border-radius: var(--radius-sm);
+  font-size: 2.6rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.startButton {
+  width: 100%;
+  margin-top: 0.9rem;
+  border-radius: var(--radius-sm);
+}
+
+.hint {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.sessionActive {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.clock {
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.score {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.ok {
+  color: var(--accent-strong);
+}
+
+.ko {
+  color: var(--danger);
+}
+
+/* ── Resumen ── */
+.summaryStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.summaryStats div {
+  padding: 0.5rem 0.25rem;
+  border-radius: var(--radius-sm);
+  background: #f4f7f6;
+}
+
+.summaryStats dt {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.summaryStats dd {
+  margin: 0.15rem 0 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.summarySub {
+  margin: 1rem 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.worstList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.worstList li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--danger-soft);
+}
+
+.worstList span {
+  font-size: 1.3rem;
+}
+
+.worstList small {
+  color: var(--muted);
+}
+
+.worstList em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.perfect {
+  margin: 1rem 0;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.summary > button {
+  margin-top: 0.75rem;
+  min-width: 8rem;
+}
+
+.selectorWrap {
+  padding: 1rem 0.75rem 2rem;
+  width: 100%;
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+@media (max-width: 380px) {
+  .summaryStats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

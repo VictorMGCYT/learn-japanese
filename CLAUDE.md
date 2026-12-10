@@ -9,7 +9,12 @@ Antes de empezar una fase nueva, proponer estructura, tipos y algoritmos y **esp
 - Estilos: **CSS Modules** (`*.module.css`) + variables globales en `src/styles/global.css`. No mezclar con otro sistema.
 - Sin router: navegación por hash (`#/practicar`, `#/estadisticas`, `#/respaldo`) en `hooks/useHashRoute.ts`.
 - Sin librerías de UI, estado ni gráficas. Añadir dependencias solo si hay una necesidad clara.
-- Audio: Web Speech API (voz `ja-JP` del sistema). En Chrome Linux requiere `--enable-speech-dispatcher`.
+- Audio de los kana: MP3 pregrabados en `public/audio/<romaji>.mp3` (104, solo hiragana; el katakana usa el de su
+  hiragana) mediante `features/practice/playKana.ts`. La tabla kana → archivo está en `data/kanaAudio.ts` y es copia
+  del diccionario `KANA` de `generar_audios.py`, que es la fuente de verdad (ぢ = di, づ = du). Un test comprueba que
+  coinciden y que los archivos existen. Con `autoPlayAudio` (activado por defecto) suena tras cada respuesta.
+- Web Speech API (`hooks/useSpeech.ts`, voz `ja-JP` del sistema): respaldo de `playKana` y voz para palabras y
+  frases. No cambiarla al tocar el audio de los kana. En Chrome Linux requiere `--enable-speech-dispatcher`.
 
 ```bash
 npm run dev         # http://localhost:5173  (--host para el móvil)
@@ -23,6 +28,7 @@ Antes de dar algo por terminado: `npm run typecheck && npm run test:run`.
 ```
 src/
 ├── data/kana.ts         # 208 kana (104 por silabario), filas del selector y romaji aceptado
+├── data/kanaAudio.ts    # kana → public/audio/<archivo>.mp3 (copia de la tabla de generar_audios.py)
 ├── data/readings/       # (Fase 2)
 ├── domain/              # lógica pura + tests
 │   ├── types.ts         # Kana, KanaRow, KanaStats, SessionRecord, Settings, ProgressData
@@ -33,7 +39,7 @@ src/
 ├── storage/             # ÚNICO acceso a persistencia: index.ts (API), localStorageAdapter.ts, schema.ts
 ├── hooks/               # useProgress (store global), useSpeech, useCountdown, useHashRoute
 ├── components/          # ui.tsx: Button, Card, Tabs, Toggle, VolumeSlider
-└── features/            # practice/ (vista + session.ts puro), selector/, stats/, backup/
+└── features/            # practice/ (vista, session.ts puro, playKana.ts), selector/, stats/, backup/
 ```
 
 ## Reglas de arquitectura

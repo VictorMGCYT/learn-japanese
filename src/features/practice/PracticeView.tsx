@@ -8,6 +8,7 @@ import { formatClock, useCountdown } from '../../hooks/useCountdown';
 import { progressStore, useProgress } from '../../hooks/useProgress';
 import { useSpeech } from '../../hooks/useSpeech';
 import { KanaSelector } from '../selector/KanaSelector';
+import { playKana } from './playKana';
 import {
   addAnswer,
   finishSession,
@@ -54,7 +55,9 @@ export function PracticeView({ active }: { active: boolean }) {
   }, []);
   const [summary, setSummary] = useState<SessionSummaryData | null>(null);
 
+  // Los kana suenan con audios pregrabados; la voz del navegador queda solo como respaldo.
   const speech = useSpeech(settings.volume);
+  const pronounce = (kana: string) => playKana(kana, { volume: settings.volume, fallback: speech.speak });
   const current = currentId ? (KANA_BY_ID.get(currentId) ?? null) : null;
 
   const clearFeedbackTimer = () => {
@@ -124,12 +127,15 @@ export function PracticeView({ active }: { active: boolean }) {
     const s = sessionRef.current;
     if (s && remainingMs(s) > 0) setSession(addAnswer(s, current.id, correct, responseMs));
 
+    // Se pronuncia el kana respondido (acierto o fallo). Si se responde rápido, playKana()
+    // corta el audio anterior para que no se encimen.
+    if (settings.autoPlayAudio) pronounce(current.id);
+
     if (correct) {
       setFlash((n) => n + 1);
       advance(stats);
     } else {
       setFeedback({ expected: current.romaji[0] ?? '', given: value.trim() });
-      if (settings.autoPlayAudio) speech.speak(current.id);
       feedbackTimer.current = window.setTimeout(() => advance(progressStore.getState().kanaStats), FEEDBACK_MS);
     }
   }
@@ -176,11 +182,6 @@ export function PracticeView({ active }: { active: boolean }) {
       <div className={styles.hero}>
         <Card className={styles.options}>
           <VolumeSlider value={settings.volume} onChange={(volume) => progressStore.updateSettings({ volume })} />
-          {!speech.available && (
-            <p className={styles.noVoice}>
-              Este navegador no tiene voz japonesa, así que el audio no está disponible.
-            </p>
-          )}
           <details className={styles.more}>
             <summary>Opciones</summary>
             <Toggle
@@ -190,7 +191,8 @@ export function PracticeView({ active }: { active: boolean }) {
               onChange={(autoAdvance) => progressStore.updateSettings({ autoAdvance })}
             />
             <Toggle
-              label="Pronunciar al fallar"
+              label="Pronunciar al responder"
+              hint="Suena el kana que acabas de contestar, aciertes o falles."
               checked={settings.autoPlayAudio}
               onChange={(autoPlayAudio) => progressStore.updateSettings({ autoPlayAudio })}
             />
@@ -203,15 +205,11 @@ export function PracticeView({ active }: { active: boolean }) {
             type="button"
             className={styles.speak}
             onClick={() => {
-              if (current) speech.speak(current.id);
+              if (current) pronounce(current.id);
               inputRef.current?.focus({ preventScroll: true });
             }}
-            disabled={!current || !speech.available}
-            title={
-              speech.available
-                ? 'Escuchar pronunciación'
-                : 'Este navegador no tiene una voz japonesa instalada'
-            }
+            disabled={!current}
+            title="Escuchar pronunciación"
             aria-label="Escuchar pronunciación"
           >
             <SpeakerIcon />

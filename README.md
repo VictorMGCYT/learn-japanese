@@ -21,6 +21,7 @@ a otro, exporta en uno e importa en el otro.
 ```
 src/
 ├── data/kana.ts              # los 208 kana, filas y variantes de romaji aceptadas
+├── data/kanaAudio.ts         # kana → audio pregrabado (copia de la tabla de generar_audios.py)
 ├── domain/                   # lógica pura (sin React), con tests
 │   ├── romaji.ts             # normalización, validación y "avanzar al acertar"
 │   ├── stats.ts              # recordAnswer, masteryScore, topMistakes
@@ -50,7 +51,13 @@ Tras cambiarlos, `npm test` comprueba que se siguen cumpliendo las propiedades b
 
 ## Audio
 
-Usa la Web Speech API con una voz `ja-JP` del sistema. Si no hay voz japonesa, el botón se desactiva y aparece un aviso.
+Los kana suenan con audios pregrabados: `public/audio/<romaji>.mp3`, que se sirven en `/audio/<romaji>.mp3`.
+Son 104, todos de hiragana, y el katakana usa el audio de su hiragana (キャ → `kya.mp3`). Los genera
+`generar_audios.py`, cuyo diccionario `KANA` es la fuente de verdad de los nombres (ぢ = `di`, づ = `du`, じゃ = `ja`).
+`src/data/kanaAudio.ts` es una copia de esa tabla, y un test avisa si deja de coincidir con el script o con los archivos.
+
+La voz del navegador (Web Speech API, voz `ja-JP` del sistema) queda como respaldo si un kana no tiene audio o el
+archivo falla. En ese caso se avisa en la consola. También es la que usarán las palabras y frases de la Fase 2.
 
 - **Chrome en Linux** no muestra voces del sistema salvo que se arranque con `google-chrome --enable-speech-dispatcher`.
   Con speech-dispatcher y espeak-ng instalados aparece una voz japonesa (suena robótica, pero sirve).

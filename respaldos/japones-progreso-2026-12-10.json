@@ -1,0 +1,577 @@
+{
+  "app": "japones",
+  "exportedAt": "2026-12-10T02:58:55.949Z",
+  "data": {
+    "schemaVersion": 1,
+    "selectedRows": [
+      "h-basic-r",
+      "h-basic-a",
+      "h-basic-k",
+      "h-basic-s",
+      "h-basic-t",
+      "h-basic-n",
+      "h-basic-h",
+      "h-basic-m",
+      "h-basic-y",
+      "h-basic-w",
+      "h-dakuten-g",
+      "h-dakuten-z",
+      "h-dakuten-d",
+      "h-dakuten-b",
+      "h-dakuten-p"
+    ],
+    "kanaStats": {
+      "け": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796867125263,
+        "lastError": null,
+        "avgResponseMs": 1401.309962697776
+      },
+      "か": {
+        "attempts": 20,
+        "errors": 0,
+        "streak": 20,
+        "lastSeen": 1796871491045,
+        "lastError": null,
+        "avgResponseMs": 1920.1714029762716
+      },
+      "う": {
+        "attempts": 25,
+        "errors": 0,
+        "streak": 25,
+        "lastSeen": 1796867126642,
+        "lastError": null,
+        "avgResponseMs": 1647.859134225132
+      },
+      "こ": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796867091189,
+        "lastError": null,
+        "avgResponseMs": 1969.7503656170143
+      },
+      "え": {
+        "attempts": 12,
+        "errors": 0,
+        "streak": 12,
+        "lastSeen": 1796866669980,
+        "lastError": null,
+        "avgResponseMs": 1163.0204315530468
+      },
+      "き": {
+        "attempts": 21,
+        "errors": 0,
+        "streak": 21,
+        "lastSeen": 1796869779561,
+        "lastError": null,
+        "avgResponseMs": 1586.6462144847324
+      },
+      "い": {
+        "attempts": 17,
+        "errors": 0,
+        "streak": 17,
+        "lastSeen": 1796869794900,
+        "lastError": null,
+        "avgResponseMs": 1381.91431667033
+      },
+      "く": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796869800461,
+        "lastError": null,
+        "avgResponseMs": 1734.6230735314632
+      },
+      "お": {
+        "attempts": 24,
+        "errors": 0,
+        "streak": 24,
+        "lastSeen": 1796869781453,
+        "lastError": null,
+        "avgResponseMs": 1619.6022896981485
+      },
+      "あ": {
+        "attempts": 16,
+        "errors": 0,
+        "streak": 16,
+        "lastSeen": 1796871469562,
+        "lastError": null,
+        "avgResponseMs": 1126.167301070741
+      },
+      "そ": {
+        "attempts": 17,
+        "errors": 0,
+        "streak": 17,
+        "lastSeen": 1796867031324,
+        "lastError": null,
+        "avgResponseMs": 1642.6200166385918
+      },
+      "て": {
+        "attempts": 21,
+        "errors": 1,
+        "streak": 19,
+        "lastSeen": 1796871475087,
+        "lastError": 1796690707643,
+        "avgResponseMs": 1411.3015566495412
+      },
+      "み": {
+        "attempts": 22,
+        "errors": 1,
+        "streak": 21,
+        "lastSeen": 1796869785067,
+        "lastError": 1796690585519,
+        "avgResponseMs": 1791.716110852271
+      },
+      "つ": {
+        "attempts": 15,
+        "errors": 0,
+        "streak": 15,
+        "lastSeen": 1796867190882,
+        "lastError": null,
+        "avgResponseMs": 1579.3472792212988
+      },
+      "ぬ": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796869813295,
+        "lastError": null,
+        "avgResponseMs": 2136.947200753808
+      },
+      "と": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796869804872,
+        "lastError": null,
+        "avgResponseMs": 1894.782450878769
+      },
+      "め": {
+        "attempts": 20,
+        "errors": 0,
+        "streak": 20,
+        "lastSeen": 1796869815275,
+        "lastError": null,
+        "avgResponseMs": 2521.244179969092
+      },
+      "さ": {
+        "attempts": 16,
+        "errors": 0,
+        "streak": 16,
+        "lastSeen": 1796869774396,
+        "lastError": null,
+        "avgResponseMs": 1429.908836261842
+      },
+      "む": {
+        "attempts": 18,
+        "errors": 0,
+        "streak": 18,
+        "lastSeen": 1796869783283,
+        "lastError": null,
+        "avgResponseMs": 1689.9730414843962
+      },
+      "た": {
+        "attempts": 21,
+        "errors": 0,
+        "streak": 21,
+        "lastSeen": 1796867064827,
+        "lastError": null,
+        "avgResponseMs": 1694.4660268446708
+      },
+      "へ": {
+        "attempts": 25,
+        "errors": 1,
+        "streak": 15,
+        "lastSeen": 1796871493133,
+        "lastError": 1796768389982,
+        "avgResponseMs": 2103.7488079039713
+      },
+      "に": {
+        "attempts": 20,
+        "errors": 1,
+        "streak": 15,
+        "lastSeen": 1796869788598,
+        "lastError": 1796697186385,
+        "avgResponseMs": 1834.156340507865
+      },
+      "せ": {
+        "attempts": 20,
+        "errors": 0,
+        "streak": 20,
+        "lastSeen": 1796867133893,
+        "lastError": null,
+        "avgResponseMs": 1277.2338068104216
+      },
+      "し": {
+        "attempts": 17,
+        "errors": 0,
+        "streak": 17,
+        "lastSeen": 1796866920941,
+        "lastError": null,
+        "avgResponseMs": 1602.1419579540625
+      },
+      "す": {
+        "attempts": 15,
+        "errors": 0,
+        "streak": 15,
+        "lastSeen": 1796867152900,
+        "lastError": null,
+        "avgResponseMs": 2360.8676443626455
+      },
+      "ひ": {
+        "attempts": 24,
+        "errors": 1,
+        "streak": 6,
+        "lastSeen": 1796871499281,
+        "lastError": 1796867163182,
+        "avgResponseMs": 3127.592888017826
+      },
+      "ち": {
+        "attempts": 16,
+        "errors": 0,
+        "streak": 16,
+        "lastSeen": 1796867173107,
+        "lastError": null,
+        "avgResponseMs": 1970.5782561868816
+      },
+      "の": {
+        "attempts": 41,
+        "errors": 3,
+        "streak": 17,
+        "lastSeen": 1796867147574,
+        "lastError": 1796866615335,
+        "avgResponseMs": 2191.2225547506114
+      },
+      "ま": {
+        "attempts": 38,
+        "errors": 4,
+        "streak": 22,
+        "lastSeen": 1796869777750,
+        "lastError": 1796697145625,
+        "avgResponseMs": 2524.4179556414806
+      },
+      "ふ": {
+        "attempts": 25,
+        "errors": 0,
+        "streak": 25,
+        "lastSeen": 1796867188397,
+        "lastError": null,
+        "avgResponseMs": 1444.2672498083784
+      },
+      "も": {
+        "attempts": 19,
+        "errors": 0,
+        "streak": 19,
+        "lastSeen": 1796867094207,
+        "lastError": null,
+        "avgResponseMs": 1614.848538408645
+      },
+      "な": {
+        "attempts": 22,
+        "errors": 1,
+        "streak": 21,
+        "lastSeen": 1796869802522,
+        "lastError": 1796690711029,
+        "avgResponseMs": 2138.716168708627
+      },
+      "は": {
+        "attempts": 35,
+        "errors": 3,
+        "streak": 29,
+        "lastSeen": 1796869808497,
+        "lastError": 1796690910208,
+        "avgResponseMs": 2394.1136512067396
+      },
+      "ね": {
+        "attempts": 30,
+        "errors": 1,
+        "streak": 15,
+        "lastSeen": 1796867157676,
+        "lastError": 1796866735792,
+        "avgResponseMs": 1939.3292579523177
+      },
+      "ほ": {
+        "attempts": 41,
+        "errors": 2,
+        "streak": 24,
+        "lastSeen": 1796871275497,
+        "lastError": 1796783590087,
+        "avgResponseMs": 2338.6077636573464
+      },
+      "や": {
+        "attempts": 22,
+        "errors": 0,
+        "streak": 22,
+        "lastSeen": 1796867082177,
+        "lastError": null,
+        "avgResponseMs": 1854.007079885479
+      },
+      "ゆ": {
+        "attempts": 21,
+        "errors": 0,
+        "streak": 21,
+        "lastSeen": 1796867053030,
+        "lastError": null,
+        "avgResponseMs": 1878.2309958470878
+      },
+      "よ": {
+        "attempts": 31,
+        "errors": 1,
+        "streak": 20,
+        "lastSeen": 1796867102551,
+        "lastError": 1796783808339,
+        "avgResponseMs": 2655.58818366964
+      },
+      "が": {
+        "attempts": 4,
+        "errors": 0,
+        "streak": 4,
+        "lastSeen": 1796871434070,
+        "lastError": null,
+        "avgResponseMs": 3150.053000000076
+      },
+      "ぎ": {
+        "attempts": 4,
+        "errors": 0,
+        "streak": 4,
+        "lastSeen": 1796871477907,
+        "lastError": null,
+        "avgResponseMs": 4235.202999999967
+      },
+      "ぐ": {
+        "attempts": 3,
+        "errors": 0,
+        "streak": 3,
+        "lastSeen": 1796871403936,
+        "lastError": null,
+        "avgResponseMs": 2487.1430000013484
+      },
+      "ご": {
+        "attempts": 1,
+        "errors": 0,
+        "streak": 1,
+        "lastSeen": 1796691347298,
+        "lastError": null,
+        "avgResponseMs": 2205.8000000044703
+      },
+      "げ": {
+        "attempts": 1,
+        "errors": 0,
+        "streak": 1,
+        "lastSeen": 1796691348757,
+        "lastError": null,
+        "avgResponseMs": 1458.7000000029802
+      },
+      "り": {
+        "attempts": 25,
+        "errors": 2,
+        "streak": 1,
+        "lastSeen": 1796871361092,
+        "lastError": 1796871320560,
+        "avgResponseMs": 2489.481203126279
+      },
+      "ら": {
+        "attempts": 31,
+        "errors": 2,
+        "streak": 22,
+        "lastSeen": 1796867136498,
+        "lastError": 1796865924503,
+        "avgResponseMs": 1845.7037598678608
+      },
+      "る": {
+        "attempts": 25,
+        "errors": 1,
+        "streak": 21,
+        "lastSeen": 1796867183254,
+        "lastError": 1796865867921,
+        "avgResponseMs": 1983.7817131009272
+      },
+      "ろ": {
+        "attempts": 33,
+        "errors": 2,
+        "streak": 22,
+        "lastSeen": 1796869791327,
+        "lastError": 1796866713328,
+        "avgResponseMs": 2119.090197082168
+      },
+      "れ": {
+        "attempts": 24,
+        "errors": 1,
+        "streak": 16,
+        "lastSeen": 1796867189600,
+        "lastError": 1796866058344,
+        "avgResponseMs": 1821.8351895207666
+      },
+      "ん": {
+        "attempts": 14,
+        "errors": 0,
+        "streak": 14,
+        "lastSeen": 1796869806533,
+        "lastError": null,
+        "avgResponseMs": 2881.5254792832075
+      },
+      "わ": {
+        "attempts": 22,
+        "errors": 2,
+        "streak": 20,
+        "lastSeen": 1796869817262,
+        "lastError": 1796866006378,
+        "avgResponseMs": 2031.303314879726
+      },
+      "を": {
+        "attempts": 13,
+        "errors": 0,
+        "streak": 13,
+        "lastSeen": 1796869810667,
+        "lastError": null,
+        "avgResponseMs": 1790.3704196638241
+      },
+      "ぜ": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871461236,
+        "lastError": null,
+        "avgResponseMs": 8096.440000000223
+      },
+      "ぺ": {
+        "attempts": 1,
+        "errors": 0,
+        "streak": 1,
+        "lastSeen": 1796871272575,
+        "lastError": null,
+        "avgResponseMs": 8871.099999999627
+      },
+      "ば": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871328193,
+        "lastError": null,
+        "avgResponseMs": 8536.070000000112
+      },
+      "ど": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871318263,
+        "lastError": null,
+        "avgResponseMs": 5945
+      },
+      "ぱ": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871337002,
+        "lastError": null,
+        "avgResponseMs": 7277.390000000409
+      },
+      "べ": {
+        "attempts": 5,
+        "errors": 1,
+        "streak": 3,
+        "lastSeen": 1796871468520,
+        "lastError": 1796871406611,
+        "avgResponseMs": 5887.6264000001975
+      },
+      "づ": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871430108,
+        "lastError": null,
+        "avgResponseMs": 2251.4000000003725
+      },
+      "ぼ": {
+        "attempts": 3,
+        "errors": 0,
+        "streak": 3,
+        "lastSeen": 1796871471652,
+        "lastError": null,
+        "avgResponseMs": 4723.1980000001
+      },
+      "じ": {
+        "attempts": 4,
+        "errors": 0,
+        "streak": 4,
+        "lastSeen": 1796871464175,
+        "lastError": null,
+        "avgResponseMs": 2719.5939999997313
+      },
+      "ぞ": {
+        "attempts": 5,
+        "errors": 1,
+        "streak": 3,
+        "lastSeen": 1796871487298,
+        "lastError": 1796871417906,
+        "avgResponseMs": 5185.574799999926
+      },
+      "ぷ": {
+        "attempts": 5,
+        "errors": 0,
+        "streak": 5,
+        "lastSeen": 1796871497560,
+        "lastError": null,
+        "avgResponseMs": 4242.359449999783
+      },
+      "び": {
+        "attempts": 2,
+        "errors": 0,
+        "streak": 2,
+        "lastSeen": 1796871466732,
+        "lastError": null,
+        "avgResponseMs": 2766.4799999995157
+      },
+      "で": {
+        "attempts": 3,
+        "errors": 0,
+        "streak": 3,
+        "lastSeen": 1796871528105,
+        "lastError": null,
+        "avgResponseMs": 7995.2699999997385
+      },
+      "ぶ": {
+        "attempts": 1,
+        "errors": 0,
+        "streak": 1,
+        "lastSeen": 1796871457581,
+        "lastError": null,
+        "avgResponseMs": 3140.0999999996275
+      }
+    },
+    "sessions": [
+      {
+        "id": "mxfj3jm1-gh2chq",
+        "startedAt": 1796784497929,
+        "durationMs": 600000,
+        "correct": 147,
+        "wrong": 0,
+        "mistakes": {}
+      },
+      {
+        "id": "mxgvz3je-kwivsv",
+        "startedAt": 1796866591658,
+        "durationMs": 600000,
+        "correct": 279,
+        "wrong": 6,
+        "mistakes": {
+          "の": 1,
+          "ろ": 2,
+          "ね": 1,
+          "り": 1,
+          "ひ": 1
+        }
+      }
+    ],
+    "settings": {
+      "volume": 1,
+      "autoPlayAudio": true,
+      "autoAdvance": false,
+      "sessionMinutes": 10,
+      "selectorTab": "hiragana"
+    }
+  }
+}

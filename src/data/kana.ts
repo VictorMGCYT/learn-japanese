@@ -64,6 +64,11 @@ export function toKatakana(text: string): string {
   return text.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
 }
 
+/** Katakana → hiragana (inverso de toKatakana). Lo que no es katakana se queda igual. */
+export function toHiragana(text: string): string {
+  return text.replace(/[ァ-ヶ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+}
+
 function build(): { kana: Kana[]; rows: KanaRow[] } {
   const kana: Kana[] = [];
   const rows: KanaRow[] = [];

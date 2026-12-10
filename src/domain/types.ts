@@ -49,7 +49,7 @@ export interface SessionRecord {
 export interface Settings {
   /** 0–1 */
   volume: number;
-  /** Pronunciar el kana cuando fallas (junto con la respuesta correcta). */
+  /** Pronunciar el kana tras cada respuesta (acierto o fallo). */
   autoPlayAudio: boolean;
   /** Aceptar sin Enter en cuanto la respuesta coincide con una variante válida. */
   autoAdvance: boolean;
